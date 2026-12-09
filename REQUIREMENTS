@@ -1,0 +1,56 @@
+StoreApp — Paquets à installer
+==============================
+
+Outils système
+--------------
+Node.js            >= 20 (testé : 22)
+npm                >= 10
+MongoDB            Atlas (cloud) ou MongoDB Community 7+
+Android Studio     Ladybug 2024.2+ avec JDK 17, Android SDK 35
+Stripe CLI         dernière version (webhooks en local)
+
+1) backend_api  —  installés par : cd backend_api && npm install   (source : backend_api/package.json)
+------------------------------------------------------------------------------------------------------
+express              ^5.1.0    serveur HTTP, routes REST, Server-Sent Events
+mongoose             ^9.13.2   accès MongoDB, schémas, agrégations
+stripe               ^19.1.0   paiements, remboursements, Stripe Connect (versements vendeurs)
+jsonwebtoken         ^9.0.3    jetons de session JWT
+bcryptjs             ^3.0.2    hachage des mots de passe
+express-rate-limit   ^8.1.0    limite les tentatives de connexion
+multer               ^2.0.2    réception des fichiers téléversés
+sharp                ^0.34.4   conversion et redimensionnement des images en WebP
+firebase-admin       ^14.5.1   envoi des notifications push (FCM)
+google-auth-library  ^11.3.4   vérification des jetons « Continuer avec Google »
+nodemailer           ^10.6.4   envoi des courriels (codes de vérification)
+dotenv               ^17.2.3   lecture du fichier .env
+
+2) admin_panel  —  installés par : cd admin_panel && npm install   (source : admin_panel/package.json)
+------------------------------------------------------------------------------------------------------
+Exécution :
+react ^17.0.2, react-dom ^17.0.2, react-router-dom ^5.3.4, react-redux ^8.1.3, @reduxjs/toolkit ^2.16.0,
+bootstrap ^5.3.9, @fortawesome/fontawesome-free ^7.3.1, leaflet ^1.9.4, leaflet.markercluster 1.5.3
+Développement / compilation :
+webpack ^5.113.0, webpack-cli ^7.3.1, webpack-dev-server ^6.1.0, babel-loader ^10.1.1, @babel/core ^8.1.4,
+@babel/preset-env ^8.1.4, @babel/preset-react ^8.0.1, css-loader ^7.1.5, style-loader ^4.0.0,
+mini-css-extract-plugin ^2.10.2, html-webpack-plugin ^5.6.8, copy-webpack-plugin ^14.0.0, dotenv ^17.2.3
+
+3) android  —  installés par Gradle (Sync)   (source : android/app/build.gradle.kts et android/gradle/libs.versions.toml)
+------------------------------------------------------------------------------------------------------
+androidx.compose:compose-bom                         2025.01.00  (ui, material3, material-icons-extended, ui-text-google-fonts)
+androidx.activity:activity-compose                   1.10.0
+androidx.core:core-ktx                               1.15.0
+androidx.navigation:navigation-compose               2.8.5
+androidx.lifecycle:lifecycle-viewmodel-compose       2.8.7
+androidx.lifecycle:lifecycle-runtime-compose         2.8.7
+org.jetbrains.kotlinx:kotlinx-coroutines-android     1.10.1
+org.jetbrains.kotlinx:kotlinx-serialization-json     1.8.0   (+ plugin kotlin("plugin.serialization"))
+com.squareup.retrofit2:retrofit                      2.11.0
+com.squareup.retrofit2:converter-kotlinx-serialization 2.11.0
+com.squareup.okhttp3:okhttp / logging-interceptor    4.12.0
+io.coil-kt.coil3:coil-compose / coil-network-okhttp  3.0.4
+androidx.datastore:datastore-preferences             1.1.2
+com.stripe:stripe-android                            21.3.0
+com.google.firebase:firebase-bom                     33.7.0  (firebase-messaging) + plugin com.google.gms.google-services
+androidx.credentials:credentials                     1.3.0   (+ credentials-play-services-auth)
+com.google.android.libraries.identity.googleid:googleid 1.1.1
+Versions de référence : les versions exactes sont celles du projet (libs.versions.toml).
