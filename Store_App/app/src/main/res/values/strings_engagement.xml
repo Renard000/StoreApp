@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty_title">Rien de neuf</string>
+    <string name="notifications_empty_message">Suivi de dossier, remboursements, commandes et sélections de l\'équipe arriveront ici.</string>
+
+    <!-- Dossier vendeur -->
+    <string name="application_title">Mon dossier vendeur</string>
+    <string name="application_form_title">Devenir vendeur</string>
+    <string name="application_step_x">Étape %1$d sur %2$d</string>
+    <string name="application_step_store">Ma boutique</string>
+    <string name="application_step_identity">Identité et adresse</string>
+    <string name="application_step_documents">Pièces justificatives</string>
+    <string name="application_step_confirm">Confirmation</string>
+    <string name="application_description">Présentation de la boutique</string>
+    <string name="application_categories">Ce que je vais vendre</string>
+    <string name="application_individual">Particulier</string>
+    <string name="application_company">Entreprise</string>
+    <string name="application_legal_name">Nom légal (comme sur la pièce d\'identité)</string>
+    <string name="application_company_name">Raison sociale</string>
+    <string name="application_business_number">Numéro d\'entreprise (NEQ / NE)</string>
+    <string name="application_phone">Téléphone</string>
+    <string name="application_address">Adresse</string>
+    <string name="application_postal_code">Code postal</string>
+    <string name="application_documents_intro">Photographiez vos documents en entier et lisibles. Ils ne sont vus que par l\'équipe StoreApp.</string>
+    <string name="application_doc_identity">Pièce d\'identité</string>
+    <string name="application_doc_address">Justificatif de domicile</string>
+    <string name="application_doc_registration">Certificat d\'immatriculation</string>
+    <string name="application_doc_tap">Toucher pour ajouter une photo</string>
+    <string name="application_doc_replace">Ajouté · toucher pour remplacer</string>
+    <string name="application_terms_text">En vendant sur StoreApp, je m\'engage à décrire honnêtement mes produits, à expédier dans les délais et à traiter les demandes de remboursement. StoreApp retient une commission sur chaque vente.</string>
+    <string name="application_accept_terms">J\'accepte les conditions vendeur</string>
+    <string name="application_previous">Précédent</string>
+    <string name="application_next">Suivant</string>
+    <string name="application_send">Envoyer mon dossier</string>
+    <string name="application_stage_sent">Déposé</string>
+    <string name="application_stage_review">Examen</string>
+    <string name="application_stage_verdict">Décision</string>
+    <string name="application_msg_submitted">Votre dossier est bien reçu. Un membre de l\'équipe va l\'examiner très bientôt.</string>
+    <string name="application_msg_review">Votre dossier est en cours d\'examen. Vous serez notifié dès qu\'une décision est prise.</string>
+    <string name="application_msg_needs_info">Il manque des éléments : complétez votre dossier pour qu\'il reparte en examen.</string>
+    <string name="application_msg_approved">Félicitations, votre boutique est ouverte ! 🎉 Ajoutez vos produits et reliez votre compte bancaire pour être payé.</string>
+    <string name="application_msg_rejected">Votre demande n\'a pas été acceptée. Vous pouvez corriger et déposer une nouvelle demande.</string>
+    <string name="application_msg_withdrawn">Vous avez retiré votre demande.</string>
+    <string name="application_missing">À compléter</string>
+    <string name="application_reason">Raison du refus</string>
+    <string name="application_complete">Compléter mon dossier</string>
+    <string name="application_new">Déposer une nouvelle demande</string>
+    <string name="application_withdraw">Retirer ma demande</string>
+    <string name="application_history">Suivi de mon dossier</string>
+
+    <!-- Remboursements (acheteur) -->
+    <string name="refund_title">Retour et remboursement</string>
+    <string name="refund_new">Nouvelle demande</string>
+    <string name="refund_deadline">Possible jusqu\'au %1$s</string>
+    <string name="refund_closed">Le délai pour demander un remboursement sur cette commande est dépassé.</string>
+    <string name="refund_nothing_left">Tous les articles de cette commande sont déjà remboursés ou en cours de demande.</string>
+    <string name="refund_not_shipped_hint">Pas encore expédié : remboursement immédiat</string>
+    <string name="refund_reason">Motif</string>
+    <string name="refund_details">Décrivez le problème</string>
+    <string name="refund_send">Demander %1$s</string>
+    <string name="refund_how">Le vendeur a 3 jours pour répondre. S\'il refuse ou ne répond pas, l\'équipe StoreApp tranche. Le remboursement arrive sur votre carte en 5 à 10 jours ouvrables.</string>
+    <string name="refund_amount_asked">Demandé : %1$s</string>
+    <string name="refund_amount_done">Remboursé : %1$s</string>
+    <string name="refund_escalate">Contester auprès de StoreApp</string>
+    <string name="refund_escalate_hint">Expliquez pourquoi le refus du vendeur ne vous convient pas.</string>
+    <string name="refund_escalate_send">Envoyer</string>
+    <string name="refund_cancel_request">Retirer ma demande</string>
+
+    <!-- Remboursements (vendeur) -->
+    <string name="vendor_refunds">Remboursements</string>
+    <string name="vendor_refunds_empty_title">Aucune demande</string>
+    <string name="vendor_refunds_empty_message">Les demandes de vos clients apparaîtront ici.</string>
+    <string name="refund_vendor_accept">Rembourser</string>
+    <string name="refund_vendor_reject">Refuser</string>
+    <string name="refund_vendor_amount">Montant à rembourser</string>
+    <string name="refund_vendor_restock">Article retourné : remettre en stock</string>
+    <string name="refund_vendor_note">Message au client (facultatif)</string>
+    <string name="refund_vendor_reason">Raison du refus (obligatoire)</string>
+    <string name="refund_vendor_confirm">Confirmer</string>
+</resources>

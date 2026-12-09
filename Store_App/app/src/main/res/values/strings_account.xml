@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Favoris -->
+    <string name="favorite_add">Ajouter aux favoris</string>
+    <string name="favorite_remove">Retirer des favoris</string>
+    <string name="favorites_empty_title">Aucun coup de cœur… pour l\'instant</string>
+    <string name="favorites_empty_message">Touchez le ♥ sur un produit pour le retrouver ici, même hors ligne.</string>
+    <string name="action_discover">Découvrir des produits</string>
+    <plurals name="favorites_count">
+        <item quantity="one">%d produit aimé</item>
+        <item quantity="other">%d produits aimés</item>
+    </plurals>
+
+    <!-- Boutiques -->
+    <string name="stores_search_hint">Rechercher une boutique ou une ville</string>
+    <string name="stores_empty_title">Pas encore de boutiques</string>
+    <string name="stores_empty_message">Les vendeurs apparaîtront ici dès qu\'ils publieront leurs produits.</string>
+    <string name="stores_no_match">Aucune boutique ne correspond à « %1$s ».</string>
+    <string name="store_products">Produits de la boutique</string>
+    <string name="store_no_products">Cette boutique n\'a pas encore de produits.</string>
+    <plurals name="store_product_count">
+        <item quantity="one">%d produit</item>
+        <item quantity="other">%d produits</item>
+    </plurals>
+
+    <!-- Recherche -->
+    <string name="search_hint">Rechercher un produit</string>
+    <string name="search_clear">Effacer</string>
+    <string name="search_ideas">Idées de recherche</string>
+    <string name="search_no_result_title">Aucun résultat</string>
+    <string name="search_no_result_message">Rien trouvé pour « %1$s ». Essayez un autre mot.</string>
+    <plurals name="search_result_count">
+        <item quantity="one">%1$d résultat pour « %2$s »</item>
+        <item quantity="other">%1$d résultats pour « %2$s »</item>
+    </plurals>
+
+    <!-- Accueil -->
+    <string name="home_greeting_morning">Bonjour, %1$s</string>
+    <string name="home_greeting_afternoon">Bon après-midi, %1$s</string>
+    <string name="home_greeting_evening">Bonsoir, %1$s</string>
+    <string name="home_greeting_generic">Bienvenue</string>
+    <string name="home_greeting_subtitle">Qu\'allez-vous dénicher aujourd\'hui ?</string>
+    <string name="home_popular">Populaires</string>
+    <string name="home_recommended">Recommandés pour vous</string>
+
+    <!-- Compte -->
+    <string name="account_stat_orders">Commandes</string>
+    <string name="account_total_spent">Total dépensé : %1$s</string>
+    <string name="account_my_orders">Mes commandes</string>
+    <string name="account_edit_profile">Modifier le profil</string>
+    <string name="account_my_favorites">Mes favoris</string>
+    <string name="account_appearance">Apparence</string>
+    <string name="account_about">À propos</string>
+    <string name="account_vendor_badge">VENDEUR</string>
+    <string name="about_message">Marketplace multi-vendeurs — projet du cours Kotlin (Jetpack Compose, MVC, Stripe).\nVersion 1.0</string>
+    <string name="theme_system">Système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="sign_out_title">Se déconnecter ?</string>
+    <string name="sign_out_message">Votre panier et vos favoris restent enregistrés sur ce téléphone.</string>
+    <string name="dialog_cancel">Annuler</string>
+    <string name="dialog_ok">OK</string>
+
+    <!-- Commandes -->
+    <string name="orders_empty_title">Aucune commande</string>
+    <string name="orders_empty_message">Vos achats apparaîtront ici avec leur reçu.</string>
+    <string name="order_status_paid">Payée</string>
+    <string name="order_status_pending">En attente</string>
+    <string name="order_status_failed">Échouée</string>
+    <string name="order_status_cancelled">Annulée</string>
+    <string name="order_status_unknown">Inconnu</string>
+    <plurals name="order_item_count">
+        <item quantity="one">%d article</item>
+        <item quantity="other">%d articles</item>
+    </plurals>
+
+    <!-- Profil -->
+    <string name="profile_email">E-mail</string>
+    <string name="profile_email_locked">L\'e-mail ne peut pas être modifié.</string>
+    <string name="profile_full_name">Nom complet</string>
+    <string name="profile_name_error">Au moins 2 caractères.</string>
+    <string name="profile_state">Province / État</string>
+    <string name="profile_city">Ville</string>
+    <string name="profile_locality">Quartier / Adresse</string>
+    <string name="profile_save">Enregistrer</string>
+    <!-- Fiche produit -->
+    <string name="product_share">Partager</string>
+    <string name="product_close">Fermer</string>
+    <string name="product_see_more">Voir plus</string>
+    <string name="product_see_less">Voir moins</string>
+    <string name="product_perk_delivery">Livraison rapide</string>
+    <string name="product_perk_return">Retour 30 jours</string>
+    <string name="product_perk_secure">Paiement sécurisé</string>
+</resources>

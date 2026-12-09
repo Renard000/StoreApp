@@ -1,0 +1,24 @@
+# Dépendances
+node_modules/
+
+# Compilation (npm run build)
+dist/
+build/
+
+# Configuration locale
+.env
+.env.*
+!.env.example
+
+# Journaux et caches
+*.log
+npm-debug.log*
+.cache/
+.eslintcache
+coverage/
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

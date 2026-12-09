@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Messagerie -->
+    <string name="chat_title">Messages</string>
+    <string name="chat_empty_title">Aucune discussion</string>
+    <string name="chat_empty_message">Une question sur un produit ? Touchez « Contacter la boutique » sur sa fiche.</string>
+    <string name="chat_say_hello">Dites bonjour 👋</string>
+    <string name="chat_first_message">Posez votre question : le vendeur vous répondra ici.</string>
+    <string name="chat_hint">Écrire un message…</string>
+    <string name="chat_send">Envoyer</string>
+
+    <!-- Vendeur sur la fiche produit -->
+    <string name="seller_sold_by">Vendu par</string>
+    <string name="seller_unknown">Boutique</string>
+    <string name="seller_contact">Contacter la boutique</string>
+
+    <!-- Ouvrir sa boutique -->
+    <string name="vendor_become">Devenir vendeur</string>
+    <string name="vendor_open_title">Ouvrir ma boutique</string>
+    <string name="vendor_open_intro">Choisissez un nom et une courte présentation. Vous pourrez ensuite publier vos produits depuis votre téléphone.</string>
+    <string name="vendor_store_name">Nom de la boutique</string>
+    <string name="vendor_store_description">Présentation (facultatif)</string>
+    <string name="vendor_store_preview">Ma boutique</string>
+    <string name="vendor_store_preview_desc">Votre présentation apparaîtra ici.</string>
+    <string name="vendor_open_button">Ouvrir ma boutique</string>
+
+    <!-- Espace vendeur -->
+    <string name="vendor_space">Espace vendeur</string>
+    <string name="vendor_today">Ventes d\'aujourd\'hui</string>
+    <string name="vendor_revenue">Revenu total</string>
+    <string name="vendor_units_sold">Articles vendus</string>
+    <string name="vendor_to_ship">À expédier</string>
+    <string name="vendor_products">Produits</string>
+    <string name="vendor_low_stock">%d produit(s) presque épuisé(s) : pensez à réapprovisionner.</string>
+    <string name="vendor_add_product">Ajouter un produit</string>
+    <string name="vendor_edit_product">Modifier le produit</string>
+    <string name="vendor_my_products">Mes produits</string>
+    <string name="vendor_orders">Commandes reçues</string>
+    <string name="vendor_view_store">Voir ma boutique</string>
+    <string name="vendor_stock">Stock : %d</string>
+    <string name="vendor_edit">Modifier</string>
+    <string name="vendor_delete">Supprimer</string>
+    <string name="vendor_delete_title">Supprimer ce produit ?</string>
+    <string name="vendor_delete_message">« %1$s » ne sera plus visible dans la marketplace.</string>
+    <string name="vendor_no_products_title">Aucun produit</string>
+    <string name="vendor_no_products_message">Publiez votre premier produit : quelques photos, un prix, et c\'est en ligne.</string>
+
+    <!-- Éditeur de produit -->
+    <string name="vendor_photos">Photos (%1$d/%2$d)</string>
+    <string name="vendor_add_photo">Ajouter</string>
+    <string name="vendor_field_name">Nom du produit</string>
+    <string name="vendor_field_price">Prix</string>
+    <string name="vendor_field_quantity">Quantité en stock</string>
+    <string name="vendor_field_description">Description</string>
+    <string name="vendor_field_description_hint">Au moins 10 caractères.</string>
+    <string name="vendor_field_category">Catégorie</string>
+    <string name="vendor_field_subcategory">Sous-catégorie</string>
+    <string name="vendor_publish">Publier</string>
+
+    <!-- Commandes vendeur -->
+    <string name="vendor_no_orders_title">Pas encore de commande</string>
+    <string name="vendor_no_orders_message">Vos ventes payées apparaîtront ici.</string>
+    <string name="vendor_contact_buyer">Écrire au client</string>
+    <string name="vendor_mark_shipped">Marquer expédiée</string>
+    <string name="vendor_mark_delivered">Marquer livrée</string>
+    <string name="fulfillment_processing">En préparation</string>
+    <string name="fulfillment_shipped">Expédiée</string>
+    <string name="fulfillment_delivered">Livrée</string>
+
+    <!-- Gains et paiements (Stripe Connect) -->
+    <string name="earnings_title">Mes gains</string>
+    <string name="earnings_paid">Déjà versé</string>
+    <string name="earnings_fee_note">Commission StoreApp %1$d %% : %2$s</string>
+    <string name="earnings_pending">En attente</string>
+    <string name="earnings_pending_hint">Payé, pas encore livré</string>
+    <string name="earnings_due">À verser</string>
+    <string name="earnings_due_hint">Livré, virement en cours</string>
+    <string name="earnings_history">Historique</string>
+    <string name="earnings_how_title">Comment je suis payé ?</string>
+    <string name="earnings_step1">Le client paie sa commande : l\'argent est conservé en sécurité par StoreApp.</string>
+    <string name="earnings_step2">Vous expédiez, puis marquez la commande « Livrée ».</string>
+    <string name="earnings_step3">Votre part (moins %1$d %% de commission) est aussitôt virée sur votre compte Stripe, puis sur votre compte bancaire.</string>
+    <string name="earning_state_paid">Versé</string>
+    <string name="earning_state_due">À verser</string>
+    <string name="earning_state_pending">En attente</string>
+    <string name="payout_not_connected">Paiements non configurés</string>
+    <string name="payout_incomplete">Inscription à terminer</string>
+    <string name="payout_ready">Prêt à recevoir vos gains</string>
+    <string name="payout_connect_hint">Reliez votre compte bancaire via Stripe pour être payé après chaque livraison.</string>
+    <string name="payout_ready_hint">Vos gains sont versés automatiquement après chaque livraison.</string>
+    <string name="payout_connect">Recevoir mes paiements</string>
+    <string name="payout_continue">Terminer mon inscription</string>
+    <string name="payout_open_stripe">Voir mes virements sur Stripe</string>
+</resources>

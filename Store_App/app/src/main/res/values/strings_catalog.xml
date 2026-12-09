@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_categories">Catégories</string>
+    <string name="category_subcategories">Sous-catégories</string>
+    <string name="category_empty">Aucune sous-catégorie pour le moment.</string>
+    <string name="categories_empty">Aucune catégorie pour le moment.</string>
+    <string name="action_back">Retour</string>
+    <string name="action_see_all">Voir tout</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="verify_title">Vérifiez votre e-mail</string>
+    <string name="verify_message">Nous avons envoyé un code à 6 chiffres à\n%1$s</string>
+    <string name="verify_button">Vérifier</string>
+    <string name="verify_resend">Renvoyer le code</string>
+    <string name="verify_resend_in">Renvoyer le code dans %1$d s</string>
+    <string name="verify_spam_hint">Rien reçu ? Regardez dans les courriers indésirables (spam).</string>
+    <string name="verify_other_account">Utiliser un autre compte</string>
+    <string name="google_continue">Continuer avec Google</string>
+    <string name="google_error">Connexion Google impossible. Vérifiez qu\'un compte Google est ajouté au téléphone.</string>
+    <string name="channel_orders">Commandes</string>
+    <string name="channel_refunds">Remboursements</string>
+    <string name="channel_account">Mon compte et dossier vendeur</string>
+    <string name="channel_messages">Messages</string>
+    <string name="channel_general">Général</string>
+    <!-- Suppression du compte -->
+    <string name="delete_title">Supprimer mon compte</string>
+    <string name="delete_what_erased">Ce qui sera effacé</string>
+    <string name="delete_what_erased_list">Nom, e-mail, mot de passe, téléphone, adresse, favoris, historique de recherche, messages, notifications et, pour un vendeur, la boutique et ses produits.</string>
+    <string name="delete_what_kept">Ce qui est conservé, sans votre nom</string>
+    <string name="delete_what_kept_list">Les factures de vos commandes, comme l\'exige la loi (obligations comptables et fiscales).</string>
+    <string name="delete_blockers">À régler avant la suppression : %1$s. Vous pouvez quand même envoyer la demande.</string>
+    <string name="delete_why">Pourquoi partez-vous ? (facultatif)</string>
+    <string name="delete_reason_unused">Je ne l\'utilise plus</string>
+    <string name="delete_reason_privacy">Vie privée</string>
+    <string name="delete_reason_other_account">J\'ai un autre compte</string>
+    <string name="delete_reason_other">Autre</string>
+    <string name="delete_password">Votre mot de passe, pour confirmer</string>
+    <string name="delete_type_confirm">Tapez SUPPRIMER pour confirmer</string>
+    <string name="delete_confirm">Demander la suppression</string>
+    <string name="delete_legal">Conformément à la Loi 25 (Québec) et à la LPRPDE, votre demande est traitée dans un délai de 30 jours. Vous serez notifié à chaque étape.</string>
+    <string name="delete_pending_title">Demande en cours de traitement</string>
+    <string name="delete_pending_message">Votre compte sera supprimé sous 30 jours au plus. Vous pouvez encore changer d\'avis.</string>
+    <string name="delete_cancel">Annuler la demande et garder mon compte</string>
+    <string name="delete_previous_rejected">Votre dernière demande a été reportée : %1$s</string>
+    <string name="auth_or">ou</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_login_title">Bon retour !</string>
+    <string name="auth_login_subtitle">Connectez-vous pour explorer nos boutiques exclusives</string>
+    <string name="auth_signup_title">Créer un compte</string>
+    <string name="auth_signup_subtitle">Rejoignez la communauté et découvrez des milliers de produits</string>
+    <string name="auth_full_name">Nom complet</string>
+    <string name="auth_email">Courriel</string>
+    <string name="auth_password">Mot de passe</string>
+    <string name="auth_show_password">Afficher le mot de passe</string>
+    <string name="auth_hide_password">Masquer le mot de passe</string>
+    <string name="auth_forgot_password">Mot de passe oublié ?</string>
+    <string name="auth_login_cta">Se connecter</string>
+    <string name="auth_signup_cta">S\'inscrire</string>
+    <string name="auth_no_account">Pas encore de compte ?</string>
+    <string name="auth_have_account">Déjà un compte ?</string>
+    <string name="auth_signup_link">S\'inscrire</string>
+    <string name="auth_login_link">Se connecter</string>
+    <string name="auth_welcome">Bienvenue, %1$s !</string>
+    <string name="error_email_empty">Entrez votre courriel</string>
+    <string name="error_email_invalid">Format de courriel invalide</string>
+    <string name="error_name_empty">Entrez votre nom complet</string>
+    <string name="error_name_short">Le nom doit contenir au moins 2 caractères</string>
+    <string name="error_password_empty">Entrez votre mot de passe</string>
+    <string name="error_password_short">Au moins 8 caractères</string>
+    <string name="error_password_weak">Ajoutez une majuscule, un chiffre et un symbole</string>
+    <string name="auth_account_created">Compte créé avec succès ! Connectez-vous avec votre mot de passe.</string>
+</resources>

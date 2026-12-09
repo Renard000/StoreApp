@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_merchant_name">StoreApp</string>
+
+    <string name="cart_added">Ajouté au panier</string>
+    <string name="cart_view">Voir le panier</string>
+    <string name="cart_remove">Retirer du panier</string>
+    <string name="cart_increase">Augmenter la quantité</string>
+    <string name="cart_browse">Découvrir les produits</string>
+    <string name="cart_subtotal">Sous-total</string>
+    <string name="cart_shipping_free">Livraison gratuite</string>
+    <string name="cart_total">Total</string>
+    <string name="cart_checkout">Passer à la caisse</string>
+    <plurals name="cart_item_count">
+        <item quantity="one">%d article</item>
+        <item quantity="other">%d articles</item>
+    </plurals>
+
+    <string name="checkout_title">Paiement</string>
+    <string name="checkout_shipping">Adresse de livraison</string>
+    <string name="checkout_summary">Récapitulatif</string>
+    <string name="checkout_full_name">Nom complet</string>
+    <string name="checkout_address">Adresse</string>
+    <string name="checkout_city">Ville</string>
+    <string name="checkout_postal_code">Code postal (ex. H2X 1Y4)</string>
+    <string name="checkout_phone">Téléphone</string>
+    <string name="checkout_field_error">Vérifiez ce champ</string>
+    <string name="checkout_pay">Payer %1$s</string>
+    <string name="checkout_secure">Paiement sécurisé par Stripe. Vos données de carte ne transitent jamais par nos serveurs.</string>
+
+    <string name="receipt_thanks">Merci pour votre commande !</string>
+    <string name="receipt_paid_message">Votre paiement a été accepté. Un reçu vous a aussi été envoyé par courriel.</string>
+    <string name="receipt_pending">Paiement en cours de confirmation</string>
+    <string name="receipt_pending_message">Cela prend parfois quelques secondes. Cette page se met à jour toute seule.</string>
+    <string name="receipt_number">N° de reçu</string>
+    <string name="receipt_date">Date</string>
+    <string name="receipt_payment">Paiement</string>
+    <string name="receipt_payment_card">Carte bancaire (Stripe)</string>
+    <string name="receipt_ship_to">Livraison à</string>
+    <string name="receipt_continue">Continuer mes achats</string>
+</resources>

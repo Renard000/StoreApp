@@ -1,0 +1,28 @@
+# Dépendances (réinstallées par npm install)
+node_modules/
+
+# Secrets : NE JAMAIS publier
+.env
+.env.*
+!.env.example
+firebase-service-account.json
+*-service-account*.json
+*.pem
+*.key
+
+# Images téléversées par les utilisateurs (données, pas du code)
+uploads/
+
+# Journaux et fichiers temporaires
+logs/
+*.log
+npm-debug.log*
+.npm/
+coverage/
+*.tmp
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

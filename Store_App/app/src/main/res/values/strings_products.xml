@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="filter_all">Tout</string>
+    <string name="category_all_products">Tous les produits</string>
+    <string name="category_no_products">Aucun produit dans cette sélection pour le moment.</string>
+    <string name="product_out_of_stock">Rupture</string>
+    <string name="product_in_stock">En stock : %1$d</string>
+    <string name="product_description">Description</string>
+    <string name="product_add_to_cart">Ajouter au panier</string>
+</resources>

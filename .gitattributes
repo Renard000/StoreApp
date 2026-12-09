@@ -1,0 +1,17 @@
+# Fins de ligne normalisées dans le dépôt
+* text=auto
+
+# Scripts shell : toujours LF (sinon ils ne s'exécutent pas sur Mac/Linux)
+gradlew text eol=lf
+*.sh    text eol=lf
+
+# Scripts Windows : toujours CRLF
+*.bat   text eol=crlf
+
+# Fichiers binaires : ne jamais convertir
+*.png binary
+*.jpg binary
+*.webp binary
+*.jar binary
+*.docx binary
+*.pptx binary

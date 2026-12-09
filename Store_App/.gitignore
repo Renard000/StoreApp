@@ -1,0 +1,37 @@
+# Fichiers générés par Gradle et Android Studio
+.gradle/
+build/
+app/build/
+**/build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Réglages locaux (chemin du SDK propre à chaque ordinateur)
+local.properties
+
+# Android Studio / IntelliJ (configuration personnelle)
+.idea/
+*.iml
+.navigation/
+
+# Secrets : NE JAMAIS publier
+app/google-services.json
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+
+# Fichiers produits
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# Journaux et système
+*.log
+.DS_Store
+Thumbs.db

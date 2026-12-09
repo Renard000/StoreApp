@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_stores">Boutiques</string>
+    <string name="nav_cart">Panier</string>
+    <string name="nav_account">Compte</string>
+
+    <string name="placeholder_favorites">Les produits que vous aimez apparaîtront ici.</string>
+    <string name="placeholder_stores">Découvrez bientôt toutes les boutiques de la marketplace.</string>
+    <string name="placeholder_cart">Votre panier est vide pour le moment.</string>
+    <string name="placeholder_account">Gérez votre profil, vos adresses et vos commandes.</string>
+    <string name="action_sign_out">Se déconnecter</string>
+</resources>
