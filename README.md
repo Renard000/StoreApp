@@ -5,7 +5,7 @@ boutique après validation de son dossier par l'administrateur. Le système comp
 
 | Module | Dossier | Technologies |
 |---|---|---|
-| Application mobile (acheteurs et vendeurs) | `android/` | Kotlin, Jetpack Compose, Retrofit, Stripe, Firebase |
+| Application mobile (acheteurs et vendeurs) | `Store_App/` | Kotlin, Jetpack Compose, Retrofit, Stripe, Firebase |
 | API REST + temps réel | `backend_api/` | Node.js 20+, Express 5, MongoDB (Mongoose 9), Stripe Connect |
 | Panel d'administration web | `admin_panel/` | React 17, Redux Toolkit, Bootstrap 5, Leaflet, Webpack 5 |
 
@@ -77,16 +77,16 @@ npm start                   # http://127.0.0.1:9000 (le serveur doit tourner sur
 
 En développement, `/api` et `/uploads` sont relayés vers `http://127.0.0.1:3000` : rien d'autre à configurer.
 
-### 2.3 Application Android (`android/`)
+### 2.3 Application Android (`Store_App/`)
 
-Le dossier `android/` est le **projet Android Studio complet** (Gradle wrapper, `settings.gradle.kts`,
+Le dossier `Store_App/` est le **projet Android Studio complet** (Gradle wrapper, `settings.gradle.kts`,
 `gradle/libs.versions.toml`, module `app/`). Rien n'est à copier à la main.
 
-1. Android Studio → **File → Open** → choisir le dossier `android/` (celui qui contient `settings.gradle.kts`).
+1. Android Studio → **File → Open** → choisir le dossier `Store_App/` (celui qui contient `settings.gradle.kts`).
    Accepter la synchronisation Gradle ; la première fois, Gradle télécharge les dépendances (quelques minutes).
 2. **Firebase** : télécharger `google-services.json` depuis la console Firebase (application Android
-   `com.example.store_app`) et le placer dans `android/app/`. Ce fichier n'est pas fourni (secret propre à chaque projet).
-3. Ouvrir `android/app/build.gradle.kts` et vérifier les trois valeurs de `defaultConfig` :
+   `com.example.store_app`) et le placer dans `Store_App/app/`. Ce fichier n'est pas fourni (secret propre à chaque projet).
+3. Ouvrir `Store_App/app/build.gradle.kts` et vérifier les trois valeurs de `defaultConfig` :
 
    | Champ | Valeur |
    |---|---|
@@ -103,7 +103,7 @@ Le dossier `android/` est le **projet Android Studio complet** (Gradle wrapper, 
 Compilation en ligne de commande (facultatif) :
 
 ```bash
-cd android
+cd Store_App
 ./gradlew assembleDebug          # APK : app/build/outputs/apk/debug/app-debug.apk
 ```
 
@@ -138,11 +138,9 @@ Exemple de compte de démonstration à créer : `admin@storeapp.ca` / `Admin#202
 ## 4. Fichiers fournis
 
 ```
-StoreApp_Livrable3/
+
 ├── README.md                         ← ce fichier
 ├── REQUIREMENTS.txt                  ← liste de tous les paquets à installer (3 modules)
-├── StoreApp_Livrable3.docx           ← document : architecture, algorithmes, classes, BD, déploiement
-├── diagrammes/                       ← diagramme de classes (draw.io + PNG), base de données
 ├── backend_api/
 │   ├── package.json / package-lock.json   ← dépendances du serveur
 │   ├── .env.example                  ← modèle de configuration (copier en .env)
@@ -156,7 +154,7 @@ StoreApp_Livrable3/
 │   ├── package.json / package-lock.json   ← dépendances du panel
 │   ├── .env.example / webpack.config.mjs
 │   └── src/  domain/ → dal/ → bll/ → web/  (architecture en couches)
-└── android/                           ← projet Android Studio complet (File → Open)
+└── Store_App/                           ← projet Android Studio complet (File → Open)
     ├── settings.gradle.kts, build.gradle.kts, gradle.properties
     ├── gradle/libs.versions.toml         ← versions des dépendances
     ├── gradlew, gradlew.bat, gradle/wrapper/   ← Gradle wrapper (aucune installation de Gradle requise)
