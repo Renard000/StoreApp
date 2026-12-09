@@ -177,7 +177,7 @@ StoreApp_Livrable3/
 
 Fichiers **non fournis** (secrets, à créer localement) : `backend_api/.env`,
 `backend_api/firebase-service-account.json`, `android/app/google-services.json`.
-Dossiers générés, à ne pas remettre : `node_modules/`, `dist/`, `android/.gradle/`, `android/build/`, `android/app/build/`.
+
 
 ---
 
