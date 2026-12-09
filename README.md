@@ -1,6 +1,3 @@
-# StoreApp
-Marketplace mobile multi-vendeurs : app Android (Kotlin, Jetpack Compose), API Node.js/Express/MongoDB et panel admin React. Paiements Stripe Connect, remboursements, messagerie et notifications en temps réel, recommandations.
-
 # StoreApp — Marketplace mobile multi-vendeurs
 
 StoreApp est une marketplace : n'importe qui peut acheter, et tout particulier ou commerçant peut ouvrir sa
@@ -10,7 +7,7 @@ boutique après validation de son dossier par l'administrateur. Le système comp
 |---|---|---|
 | Application mobile (acheteurs et vendeurs) | `android/` | Kotlin, Jetpack Compose, Retrofit, Stripe, Firebase |
 | API REST + temps réel | `backend_api/` | Node.js 20+, Express 5, MongoDB (Mongoose 9), Stripe Connect |
-| Panel d'administration web | `admin_panel/` | React 18, Redux Toolkit, Bootstrap 5, Leaflet, Webpack 5 |
+| Panel d'administration web | `admin_panel/` | React 17, Redux Toolkit, Bootstrap 5, Leaflet, Webpack 5 |
 
 ---
 
@@ -82,17 +79,33 @@ En développement, `/api` et `/uploads` sont relayés vers `http://127.0.0.1:300
 
 ### 2.3 Application Android (`android/`)
 
-1. Ouvrir le projet Android Studio `Store_App` (package `com.example.store_app`).
-2. Copier le contenu de `android/app/src/main/` (dossiers `java/` et `res/`) dans `app/src/main/` du projet.
-   Les fichiers du thème (`ui/theme/Color.kt`, `Theme.kt`, `Type.kt`) sont ceux du projet d'origine et restent en place.
-3. Comparer `app/build.gradle.kts` avec `android/app/build.gradle.kts.reference` et ajouter les dépendances
-   et les `buildConfigField` manquants :
-   - `BASE_URL` : `http://10.0.2.2:3000/` sur émulateur, ou `http://IP_DU_PC:3000/` sur un vrai téléphone ;
-   - `STRIPE_PUBLISHABLE_KEY` : la clé **publique** `pk_test_…` ;
-   - `GOOGLE_WEB_CLIENT_ID` : le même ID que dans le `.env` du serveur.
-4. Compléter `AndroidManifest.xml` à partir de `android/AndroidManifest.reference.xml`.
-5. Firebase : placer `google-services.json` dans `app/` et ajouter le plugin `com.google.gms.google-services`.
-6. **Sync Gradle**, puis **Run** sur un émulateur avec Google Play.
+Le dossier `android/` est le **projet Android Studio complet** (Gradle wrapper, `settings.gradle.kts`,
+`gradle/libs.versions.toml`, module `app/`). Rien n'est à copier à la main.
+
+1. Android Studio → **File → Open** → choisir le dossier `android/` (celui qui contient `settings.gradle.kts`).
+   Accepter la synchronisation Gradle ; la première fois, Gradle télécharge les dépendances (quelques minutes).
+2. **Firebase** : télécharger `google-services.json` depuis la console Firebase (application Android
+   `com.example.store_app`) et le placer dans `android/app/`. Ce fichier n'est pas fourni (secret propre à chaque projet).
+3. Ouvrir `android/app/build.gradle.kts` et vérifier les trois valeurs de `defaultConfig` :
+
+   | Champ | Valeur |
+   |---|---|
+   | `BASE_URL` | `http://10.0.2.2:3000/` sur émulateur ; `http://IP_DU_PC:3000/` sur un vrai téléphone (avec `HOST=0.0.0.0` dans le `.env` du serveur) |
+   | `STRIPE_PUBLISHABLE_KEY` | votre clé **publique** Stripe `pk_test_…` (jamais la clé secrète `sk_…`) |
+   | `GOOGLE_WEB_CLIENT_ID` | l'ID client OAuth « Application Web », le même que dans le `.env` du serveur |
+
+4. **Connexion Google** : obtenir l'empreinte SHA-1 de la clé de debug avec
+   `./gradlew signingReport` (Windows : `gradlew.bat signingReport`) et l'ajouter dans Firebase →
+   Paramètres du projet → votre application Android.
+5. **Sync Gradle** (icône éléphant), puis **Run ▶** sur un émulateur API 26+ **avec Google Play**
+   (nécessaire pour Google et les notifications push).
+
+Compilation en ligne de commande (facultatif) :
+
+```bash
+cd android
+./gradlew assembleDebug          # APK : app/build/outputs/apk/debug/app-debug.apk
+```
 
 ---
 
@@ -143,21 +156,28 @@ StoreApp_Livrable3/
 │   ├── package.json / package-lock.json   ← dépendances du panel
 │   ├── .env.example / webpack.config.mjs
 │   └── src/  domain/ → dal/ → bll/ → web/  (architecture en couches)
-└── android/
-    ├── app/build.gradle.kts.reference     ← dépendances Gradle et réglages
-    ├── AndroidManifest.reference.xml      ← permissions, service push
-    └── app/src/main/
-        ├── java/com/example/store_app/
-        │   ├── MainActivity.kt, StoreApplication.kt
-        │   ├── models/       ← Modèle : entités, interfaces et implémentations des repositories, réseau
-        │   ├── controllers/  ← Contrôleur : ViewModels (StateFlow), états, actions
-        │   ├── views/        ← Vue : écrans, composants, navigation
-        │   └── push/         ← notifications Firebase
-        └── res/  values/strings_*.xml, drawable/
+└── android/                           ← projet Android Studio complet (File → Open)
+    ├── settings.gradle.kts, build.gradle.kts, gradle.properties
+    ├── gradle/libs.versions.toml         ← versions des dépendances
+    ├── gradlew, gradlew.bat, gradle/wrapper/   ← Gradle wrapper (aucune installation de Gradle requise)
+    └── app/
+        ├── build.gradle.kts              ← dépendances du module et BASE_URL / clés publiques
+        ├── google-services.json          ← À AJOUTER (non fourni)
+        └── src/main/
+            ├── AndroidManifest.xml       ← permissions Internet et notifications, service push
+            ├── java/com/example/store_app/
+            │   ├── MainActivity.kt, StoreApplication.kt
+            │   ├── models/       ← Modèle : entités, interfaces et implémentations des repositories, réseau
+            │   ├── controllers/  ← Contrôleur : ViewModels (StateFlow), états, actions
+            │   ├── views/        ← Vue : écrans, composants, navigation
+            │   ├── ui/theme/     ← couleurs, typographie, thème Material 3
+            │   └── push/         ← notifications Firebase
+            └── res/              ← chaînes (strings_*.xml), icônes, polices
 ```
 
 Fichiers **non fournis** (secrets, à créer localement) : `backend_api/.env`,
-`backend_api/firebase-service-account.json`, `app/google-services.json`.
+`backend_api/firebase-service-account.json`, `android/app/google-services.json`.
+Dossiers générés, à ne pas remettre : `node_modules/`, `dist/`, `android/.gradle/`, `android/build/`, `android/app/build/`.
 
 ---
 
@@ -178,5 +198,8 @@ Fichiers **non fournis** (secrets, à créer localement) : `backend_api/.env`,
 | « Réponse inattendue du serveur » | Données anciennes ou format inattendu | Redémarrer le serveur ; Logcat → filtre `StoreApp/API` donne le champ exact |
 | Le panel refuse la connexion | Compte non administrateur | Créer / promouvoir le compte avec `scripts/create-admin.js` |
 | La carte admin est vide | Profils sans adresse, ou géocodage en cours | Les profils doivent avoir ville / province ; bouton « Localiser N compte(s) » de la page Carte |
-| `Unresolved reference BuildConfig` | `buildConfig = true` manquant | L'ajouter dans `buildFeatures` puis Sync Gradle |
+| `Unresolved reference BuildConfig` | `buildConfig = true` manquant | L'ajouter dans `buildFeatures` de `app/build.gradle.kts`, puis Sync Gradle |
+| `File google-services.json is missing` | Fichier Firebase absent | Le placer dans `android/app/` puis Sync Gradle |
+| Gradle échoue : « Unsupported Java » / JDK | Mauvais JDK | Settings → Build Tools → Gradle → Gradle JDK = 17 (ou le JDK intégré d'Android Studio) |
+| Erreurs étranges après une mise à jour | Cache Gradle / IDE | Build → Clean Project, puis File → Invalidate Caches → Restart |
 | Erreur `aapt` sur une chaîne | Apostrophe non échappée dans `strings_*.xml` | Écrire `\'` |
